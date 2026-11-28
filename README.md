@@ -1,10 +1,9 @@
 # My Rosé Pine dotfiles [KDE]!
 
 * ROFI: The app launcher and power menu
-* Fastfetch
-* Plasma widgets, windows, icons and colorschemes
+* Fastfetch (theme and icons)
+* Plasma widgets, window decoration (klassy), and colorschemes
 * Discord, Fluxer and firefox theme (with mtab)
-* Widgets
 * Wallpapers
 
 # Screenshots
@@ -15,3 +14,10 @@
 <img width="1920" height="1080" alt="2026-11-28_10-45" src="https://github.com/user-attachments/assets/b8f4db9a-4d76-4fb0-82aa-3425b3ca63c8" />
 <img width="1920" height="1080" alt="2026-11-28_10-45_1" src="https://github.com/user-attachments/assets/d1ae69b0-f63e-493d-b6b1-cacdd66f21b8" />
 <img width="1920" height="1080" alt="2026-11-28_10-46" src="https://github.com/user-attachments/assets/e8159b56-ee0d-4136-a6c8-2ac44e2ae181" />
+
+# Another stuff
+
+* Icons: https://bitbucket.org/dirn-typo/yet-another-monochrome-icon-set/src/main/
+* Unimatrix: https://github.com/will8211/unimatrix
+* Lavat: https://github.com/AngelJumbo/lavat
+* Kitty theme: https://github.com/rose-pine/kitty
