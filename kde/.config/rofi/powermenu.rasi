@@ -13,9 +13,6 @@ configuration {
     font: "Iosevka Nerd Font 17";
 }
 
-/* Fundo em ecrã inteiro, escurecido.
-   O padding horizontal em % define a largura da fileira de botões
-   (29% de cada lado = 42% do ecrã para a caixa dos botões). */
 window {
     transparency: "real";
     fullscreen: true;
@@ -24,7 +21,6 @@ window {
     children: [ mainbox ];
 }
 
-/* "dummy" expande e empurra o conteúdo para o centro vertical */
 mainbox {
     background-color: transparent;
     orientation: vertical;
@@ -32,10 +28,9 @@ mainbox {
     spacing: 30px;
 }
 
-/* ---------- Cabeçalho: pílula com largura = texto ---------- */
 header {
     orientation: horizontal;
-    children: [ inputbar, dummy ];   /* pílula à esquerda */
+    children: [ inputbar, dummy ];
     expand: false;
 }
 
@@ -54,8 +49,6 @@ prompt {
     expand: false;
 }
 
-/* ---------- 4 botões lado a lado, dentro de uma caixa ---------- */
-/* A própria listview é a caixa que envolve os botões */
 listview {
     background-color: @bg;
     padding: 22px;
@@ -99,8 +92,6 @@ element-text {
     markup: true;
 }
 
-/* ---------- Rodapé (uptime): pílula com largura = texto ----------
-   O texto é injetado pelo script via -theme-str (propriedade "str"). */
 footer {
     orientation: horizontal;
     children: [ dummy, textbox-uptime, dummy ];
