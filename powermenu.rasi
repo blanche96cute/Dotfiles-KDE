@@ -1,0 +1,116 @@
+configuration {
+    show-icons: false;
+    hover-select: true;
+    me-select-entry: "";
+    me-accept-entry: "MousePrimary";
+}
+
+@import "colors.rasi"
+
+* {
+    background-color: transparent;
+    text-color: @fg-normal;
+    font: "Iosevka Nerd Font 17";
+}
+
+/* Fundo em ecrã inteiro, escurecido.
+   O padding horizontal em % define a largura da fileira de botões
+   (29% de cada lado = 42% do ecrã para a caixa dos botões). */
+window {
+    transparency: "real";
+    fullscreen: true;
+    background-color: @bg-dim;
+    padding: 0px 29%;
+    children: [ mainbox ];
+}
+
+/* "dummy" expande e empurra o conteúdo para o centro vertical */
+mainbox {
+    background-color: transparent;
+    orientation: vertical;
+    children: [ dummy, header, listview, footer, dummy ];
+    spacing: 30px;
+}
+
+/* ---------- Cabeçalho: pílula com largura = texto ---------- */
+header {
+    orientation: horizontal;
+    children: [ inputbar, dummy ];   /* pílula à esquerda */
+    expand: false;
+}
+
+inputbar {
+    background-color: @yellow;
+    border-radius: 18px;
+    padding: 17px 41px;
+    children: [ prompt ];
+    expand: false;
+}
+
+prompt {
+    background-color: transparent;
+    text-color: @bg-dim;
+    font: "Iosevka Nerd Font Bold 18";
+    expand: false;
+}
+
+/* ---------- 4 botões lado a lado, dentro de uma caixa ---------- */
+/* A própria listview é a caixa que envolve os botões */
+listview {
+    background-color: @bg;
+    padding: 22px;
+    border-radius: 26px;
+    columns: 4;
+    lines: 1;
+    spacing: 22px;
+    cycle: true;
+    dynamic: false;
+    scrollbar: false;
+    layout: vertical;
+    fixed-height: true;
+    fixed-columns: true;
+    expand: false;
+}
+
+element {
+    background-color: @bg-alt;
+    text-color: @fg-normal;
+    border-radius: 22px;
+    padding: 41px 0px;
+    cursor: pointer;
+}
+
+element normal.normal, element alternate.normal {
+    background-color: @bg-alt;
+    text-color: @fg-normal;
+}
+
+element selected.normal {
+    background-color: @purple;
+    text-color: @bg-dim;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    vertical-align: 0.5;
+    horizontal-align: 0.5;
+    font: "Iosevka Nerd Font 39";
+    markup: true;
+}
+
+/* ---------- Rodapé (uptime): pílula com largura = texto ----------
+   O texto é injetado pelo script via -theme-str (propriedade "str"). */
+footer {
+    orientation: horizontal;
+    children: [ dummy, textbox-uptime, dummy ];
+    expand: false;
+}
+
+textbox-uptime {
+    background-color: @bg;
+    text-color: @fg-normal;
+    border-radius: 18px;
+    padding: 17px 41px;
+    expand: false;
+}
