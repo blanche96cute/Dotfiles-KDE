@@ -1,0 +1,32 @@
+import QtQuick
+import org.kde.taskmanager as TaskManager
+
+Item {
+    id: root
+    visible: false
+
+    property int currentPage: 0
+    readonly property int count: vdi.numberOfDesktops
+    readonly property int rowCount: Math.max(1, vdi.desktopLayoutRows)
+
+function syncPage() {
+    const i = vdi.desktopIds.indexOf(vdi.currentDesktop)
+    console.log("[kara] sync: current=", vdi.currentDesktop, "ids=", vdi.desktopIds, "idx=", i)
+    currentPage = i < 0 ? 0 : i
+}
+function changePage(i) {
+    console.log("[kara] changePage:", i, "ids=", vdi.desktopIds)
+    if (i >= 0 && i < vdi.desktopIds.length)
+        vdi.requestActivate(vdi.desktopIds[i])
+}    function addDesktop()    { vdi.requestCreateDesktop(vdi.numberOfDesktops) }
+    function removeDesktop() { vdi.requestRemoveDesktop(vdi.numberOfDesktops - 1) }
+
+    TaskManager.VirtualDesktopInfo { id: vdi }
+
+    Connections {
+        target: vdi
+        function onCurrentDesktopChanged() { root.syncPage() }
+        function onDesktopIdsChanged()     { root.syncPage() }
+    }
+    Component.onCompleted: syncPage()
+}
