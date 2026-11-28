@@ -1,7 +1,3 @@
-/* Launcher "bento": cartões de cantos suaves (nem retos, nem pílulas) separados por frestas,
-   dentro de uma base escura que sobe do chão da tela. Janela normal, sem tela cheia.
-   Base opaca: o blur forçado do KDE não cria retângulos borrados. */
-
 configuration {
     modi: "drun";
     show-icons: false;
@@ -25,7 +21,6 @@ configuration {
     font: "Iosevka Nerd Font 15";
 }
 
-/* ---------- Base: opaca (@bg), colada no chão, topo levemente arredondado ---------- */
 window {
     location: south;
     anchor: south;
@@ -39,7 +34,6 @@ window {
     children: [ mainbox ];
 }
 
-/* Embaixo, a lista toca o chão */
 mainbox {
     background-color: transparent;
     border: 0px;
@@ -49,7 +43,6 @@ mainbox {
     padding: 12px 12px 0px 12px;
 }
 
-/* ---------- Primeira fileira: ladrilho amarelo + cartão de pesquisa ---------- */
 header {
     orientation: horizontal;
     children: [ textbox-yellow, inputbar ];
@@ -87,10 +80,9 @@ entry {
     vertical-align: 0.5;
 }
 
-/* ---------- A lista: toda em @bg-alt, encostada no chão ---------- */
 listview {
     background-color: @bg-alt;
-    border: 0px;                       /* sem borda (e sem a listra tracejada do tema padrão) */
+    border: 0px;
     border-color: transparent;
     margin: 0px;
     border-radius: 12px 12px 0px 0px;
