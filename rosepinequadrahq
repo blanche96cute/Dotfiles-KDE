@@ -1,0 +1,42 @@
+:root {
+  --name: "Rosé Pine";
+  --window: #191724;
+  --title-bar: #191724;
+  --card: #1f1d2e;
+  --dialog: #26233a;
+  --border: #403d52;
+  --strong-border: #524f67;
+  --shade: rgba(15, 14, 23, 0.72);
+  --text: #e0def4;
+  --dimmed: #908caa;
+  --accent: #ebbcba;
+  --on-accent: #191724;
+  --accent-text: #ebbcba;
+  --success: #9ccfd8;
+  --warning: #f6c177;
+  --destructive: #eb6f92;
+  --radius: 5px;
+}
+
+::selection {
+  background-color: #403d52;
+  color: #e0def4;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #191724;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #403d52;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #524f67;
+}
