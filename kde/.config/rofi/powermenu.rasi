@@ -9,23 +9,24 @@ configuration {
 
 * {
     background-color: transparent;
-    text-color: @fg-normal;
-    font: "Iosevka Nerd Font 17";
+    text-color: @fg;
+    font: "Iosevka Nerd Font 16";
+    border: 0px;
 }
 
 window {
     transparency: "real";
     fullscreen: true;
     background-color: @bg-dim;
-    padding: 0px 29%;
-    children: [ mainbox ];
+    padding: 0px 26%;
+    children: [ wrap ];
 }
 
-mainbox {
+wrap {
     background-color: transparent;
     orientation: vertical;
-    children: [ dummy, header, listview, footer, dummy ];
-    spacing: 30px;
+    children: [ dummy, header, mainbox, dummy ];
+    spacing: 24px;
 }
 
 header {
@@ -35,27 +36,35 @@ header {
 }
 
 inputbar {
-    background-color: @yellow;
-    border-radius: 18px;
-    padding: 17px 41px;
+    background-color: transparent;
+    padding: 0px 4px;
     children: [ prompt ];
     expand: false;
 }
 
 prompt {
     background-color: transparent;
-    text-color: @bg-dim;
-    font: "Iosevka Nerd Font Bold 18";
+    text-color: @c1;
+    font: "Iosevka Nerd Font Bold 20";
+    expand: false;
+}
+
+mainbox {
+    background-color: @bg;
+    border-radius: 10px;
+    padding: 28px 26px 24px 26px;
+    orientation: vertical;
+    children: [ listview, message ];
+    spacing: 14px;
     expand: false;
 }
 
 listview {
-    background-color: @bg;
-    padding: 22px;
-    border-radius: 26px;
+    background-color: transparent;
+    padding: 0px;
     columns: 4;
     lines: 1;
-    spacing: 22px;
+    spacing: 24px;
     cycle: true;
     dynamic: false;
     scrollbar: false;
@@ -67,19 +76,20 @@ listview {
 
 element {
     background-color: @bg-alt;
-    text-color: @fg-normal;
-    border-radius: 22px;
-    padding: 41px 0px;
+    text-color: @fg;
+    border-radius: 10px;
+    padding: 48px 0px;
     cursor: pointer;
+    children: [ element-text ];
 }
 
 element normal.normal, element alternate.normal {
     background-color: @bg-alt;
-    text-color: @fg-normal;
+    text-color: @fg;
 }
 
 element selected.normal {
-    background-color: @purple;
+    background-color: @c6;
     text-color: @bg-dim;
 }
 
@@ -88,20 +98,23 @@ element-text {
     text-color: inherit;
     vertical-align: 0.5;
     horizontal-align: 0.5;
-    font: "Iosevka Nerd Font 39";
+    font: "Iosevka Nerd Font 43";
     markup: true;
+    expand: true;
 }
 
-footer {
-    orientation: horizontal;
-    children: [ dummy, textbox-uptime, dummy ];
+message {
+    background-color: transparent;
+    padding: 10px 0px 0px 0px;
     expand: false;
 }
 
-textbox-uptime {
-    background-color: @bg;
-    text-color: @fg-normal;
-    border-radius: 18px;
-    padding: 17px 41px;
-    expand: false;
+textbox {
+    background-color: transparent;
+    text-color: @fg-alt;
+    padding: 0px;
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+    font: "Iosevka Nerd Font 14";
+    expand: true;
 }
