@@ -2,19 +2,20 @@
     bg-dim:      #21202e;
     bg:          #191724;
     bg-alt:      #1f1d2e;
-    red:         #eb6f92;
-    blue:        #31748f;
-    yellow:      #f6c177;
-    orange:      #ebbcba;
-    purple:      #c4a7e7;
-    aqua:        #9ccfd8;
-    gray:        #524f67;
+
+    c1:          #eb6f92;
+    c2:          #f6c177;
+    c3:          #ebbcba;
+    c4:          #31748f;
+    c5:          #9ccfd8;
+    c6:          #c4a7e7;
+
     fg:          #e0def4;
     fg-alt:      #908caa;
     fg-low:      #6e6a86;
 
     bg-normal:   @bg;
-    bg-selected: @purple;
+    bg-selected: @c6;
     fg-normal:   @fg;
     fg-selected: @bg-dim;
 }
