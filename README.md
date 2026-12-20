@@ -6,16 +6,19 @@
 * Discord, Fluxer and firefox theme (with mtab)
 * Wallpapers
 
+
 # Screenshots
-<img width="1920" height="1080" alt="2026-12-13_23-12_3" src="https://github.com/user-attachments/assets/9c5675b1-2ef1-4de1-a60d-a06c192a3471" />
-<img width="1920" height="1080" alt="2026-12-13_23-12_4" src="https://github.com/user-attachments/assets/8a689e11-7177-40f3-928f-3522c2df6a5e" />
-<img width="1920" height="1080" alt="2026-12-13_23-19" src="https://github.com/user-attachments/assets/d1709b63-f6b6-4bf7-9bf9-63b8f2e806ea" />
-<img width="1920" height="1080" alt="2026-12-13_23-12" src="https://github.com/user-attachments/assets/7b597d55-2362-40ac-845c-73dc591c1f84" />
-<img width="1920" height="1080" alt="2026-12-13_23-12_1" src="https://github.com/user-attachments/assets/5a185bbc-50a9-4056-bd33-0ffdc826962b" />
+<img width="1920" height="1080" alt="2026-12-20_15-58" src="https://github.com/user-attachments/assets/d9f9f4dc-d9cf-4658-8d53-fcc311cb05ad" />
+<img width="1920" height="1080" alt="2026-12-20_16-00_1" src="https://github.com/user-attachments/assets/c2a1640a-63a3-4be5-9ba8-e754156089f1" />
+<img width="1920" height="1080" alt="2026-12-20_15-58_1" src="https://github.com/user-attachments/assets/53d93fc8-e9bc-42d6-a9f1-3f9478d97839" />
+<img width="1920" height="1080" alt="2026-12-20_15-59" src="https://github.com/user-attachments/assets/8bf1fd97-25b0-44d1-b42a-ad59fb9cb938" />
+<img width="1920" height="1080" alt="2026-12-20_15-59_1" src="https://github.com/user-attachments/assets/701e6f92-dc58-4dd3-847c-323136654004" />
+<img width="1920" height="1080" alt="2026-12-20_16-00" src="https://github.com/user-attachments/assets/dce741a1-fd09-4b9a-9f49-e5593234793c" />
+<img width="1920" height="1080" alt="2026-12-20_16-05" src="https://github.com/user-attachments/assets/e34846f8-d4d3-4080-9343-110e5a781d6e" />
+
 
 # Another stuff
 
 * Icons: https://bitbucket.org/dirn-typo/yet-another-monochrome-icon-set/src/main/
-* Unimatrix: https://github.com/will8211/unimatrix
-* Lavat: https://github.com/AngelJumbo/lavat
-* Kitty theme: https://github.com/rose-pine/kitty
+* Foot theme: https://github.com/rose-pine/foot
+* Cava theme: https://github.com/rose-pine/cava
