@@ -1,4 +1,4 @@
-# My Rosé Pine dotfiles [KDE]!
+# My [Rosé Pine](https://rosepinetheme.com/) dotfiles [KDE]!
 
 * ROFI: The app launcher and power menu
 * Fastfetch (theme and icons)
